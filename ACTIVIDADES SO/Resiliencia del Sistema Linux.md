@@ -47,7 +47,8 @@ ip -br a
 
 **📸 Captura 1: directorios creados e IP del servidor BACKUP**
 
-> [Insertar captura 1 aquí]
+<img width="717" height="113" alt="image" src="https://github.com/user-attachments/assets/c56dc0dc-22ec-4f6d-9443-023c357966d7" />
+
 
 ## 3. Instalación y configuración de Restic (pasos 3 a 6)
 

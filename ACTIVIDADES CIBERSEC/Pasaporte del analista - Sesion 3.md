@@ -15,10 +15,6 @@ Caso ficticio: Óptica Vila. Actividad individual. Plantilla pendiente de comple
 | 7 | Pendiente | Pendiente | Pendiente |
 | 8 | Pendiente | Pendiente | Pendiente |
 
-**Captura 1: tabla de sesgos completada**
-
-> Insertar captura 1 aquí.
-
 ## 3.2. Mini-ACH: entrada en la VPN
 
 Copiar las hipótesis y evidencias exactas del expediente. Marcar C (compatible), I (incompatible) o N (neutra), justificando brevemente las valoraciones. Añadir las filas y columnas que indique el material.
@@ -31,10 +27,6 @@ Copiar las hipótesis y evidencias exactas del expediente. Marcar C (compatible)
 Hipótesis ganadora: pendiente.
 
 Evidencia que descarta H2 y justificación: pendiente.
-
-**Captura 2: matriz ACH completa, recuento y conclusión**
-
-> Insertar captura 2 aquí.
 
 ## 3.3. Probabilidad ICD 203
 
@@ -51,37 +43,21 @@ Evidencia que descarta H2 y justificación: pendiente.
 
 Enunciado 8: nivel de confianza y justificación: pendiente.
 
-**Captura 3: tabla de probabilidades y confianza completada**
-
-> Insertar captura 3 aquí.
-
 ## 3.4. Comunicación
 
 Responder cada enunciado de la diapositiva indicando qué elemento falla y por qué.
 
 Pendiente de los enunciados.
 
-**Captura 4: respuestas sobre comunicación**
-
-> Insertar captura 4 aquí.
-
 ## 3.5. BLUF para la gerente
 
 Pendiente de la conclusión de la matriz ACH. Máximo cuatro líneas: conclusión primero, expresión de probabilidad, acción con plazo y sin jerga técnica.
-
-**Captura 5: BLUF definitivo**
-
-> Insertar captura 5 aquí.
 
 ## 3.6. Ética y legalidad
 
 Responder Sí o No a cada enunciado y justificar con la norma o principio ético correspondiente.
 
 Pendiente de los enunciados.
-
-**Captura 6: respuestas de ética y legalidad**
-
-> Insertar captura 6 aquí.
 
 ## 3.7. Reflexión final
 
@@ -98,10 +74,6 @@ Pendiente de los enunciados.
 
 Ampliar cada respuesta hasta 3–5 líneas en la hoja de entrega.
 
-**Captura 7: respuestas de reflexión final completadas**
-
-> Insertar captura 7 aquí.
-
 ## Entrega
 
-Completar la hoja de respuestas y exportar un único PDF con el nombre Apellido_Nombre_S3.pdf. Las capturas son apoyo para GitHub, no un requisito explícito del enunciado.
+Completar la hoja de respuestas y exportar un único PDF con el nombre Apellido_Nombre_S3.pdf.
